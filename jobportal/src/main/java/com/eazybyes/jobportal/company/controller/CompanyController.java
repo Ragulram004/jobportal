@@ -1,16 +1,13 @@
 package com.eazybyes.jobportal.company.controller;
 
 import com.eazybyes.jobportal.dto.CompanyDto;
-import com.eazybyes.jobportal.entity.Company;
-import com.eazybyes.jobportal.service.ICompanyService;
+import com.eazybyes.jobportal.company.service.ICompanyService;
 import lombok.RequiredArgsConstructor;
-import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.http.ResponseEntity;
 import org.springframework.web.bind.annotation.GetMapping;
 import org.springframework.web.bind.annotation.RequestMapping;
 import org.springframework.web.bind.annotation.RestController;
 
-import javax.swing.*;
 import java.util.List;
 
 @RestController

@@ -1,4 +1,4 @@
-package com.eazybyes.jobportal.service;
+package com.eazybyes.jobportal.company.service;
 
 import com.eazybyes.jobportal.dto.CompanyDto;
 

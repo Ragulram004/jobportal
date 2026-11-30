@@ -1,9 +1,9 @@
-package com.eazybyes.jobportal.service.impl;
+package com.eazybyes.jobportal.company.service.impl;
 
 import com.eazybyes.jobportal.dto.CompanyDto;
 import com.eazybyes.jobportal.entity.Company;
 import com.eazybyes.jobportal.repository.CompanyRepository;
-import com.eazybyes.jobportal.service.ICompanyService;
+import com.eazybyes.jobportal.company.service.ICompanyService;
 import lombok.RequiredArgsConstructor;
 import org.springframework.stereotype.Service;
 
